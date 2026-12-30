@@ -39,7 +39,7 @@ def get_system_prompt(data_summary: str) -> str:
 def get_chat_response(
     client: Groq,
     messages: list,
-    model: str = "llama-3.1-8b-instant",
+    model: str = "openai/gpt-oss-20b",
 ) -> str:
     """
     Send messages to Groq and return the assistant's response.
@@ -61,7 +61,7 @@ def get_chat_response(
 def get_streaming_response(
     client: Groq,
     messages: list,
-    model: str = "llama-3.1-8b-instant",
+    model: str = "openai/gpt-oss-20b",
 ):
     """
     Stream response from Groq for a more interactive chat experience.
