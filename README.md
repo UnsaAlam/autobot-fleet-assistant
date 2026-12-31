@@ -2,6 +2,17 @@
 
 A Streamlit assistant that answers questions about fleet, bookings, payments and workshop jobs from a Google Sheet, with a dashboard and email summaries.
 
+## Tech Stack
+
+| Area | Tools |
+|---|---|
+| Language | Python |
+| App | Streamlit |
+| AI | Groq LLM API |
+| Data | Google Sheets, pandas |
+| Charts | Plotly |
+| Deployment | Vercel |
+
 ## Architecture
 
 ```mermaid
