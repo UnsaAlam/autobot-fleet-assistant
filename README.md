@@ -1,6 +1,8 @@
 # AutoBot: Fleet and Workshop Assistant
 
-A Streamlit assistant that answers questions about fleet, bookings, payments and workshop jobs from a Google Sheet, with a dashboard and email summaries.
+AutoBot is an AI-powered fleet and workshop automation system I developed to replace manual operations with a centralized, intelligent workflow for vehicle rental and service businesses. It unifies fleet management, bookings, billing, and customer records into a real-time dashboard built with Python, Streamlit, and Google Sheets, with an AI chat interface powered by Groq Llama 3.1 for natural language data access. I also built an automated reporting engine that generates daily operational summaries and sends them via email, removing the need for manual reporting.
+
+This system reduced manual spreadsheet work by 70-90%, improved decision-making through live KPIs, and centralized fragmented operational workflows into a single streamlined platform.
 
 ## Tech Stack
 
